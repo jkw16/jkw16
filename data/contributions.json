@@ -1,43 +1,8 @@
 {
   "user": "jkw16",
-  "fetched_at": "2026-12-05T15:35:54.939070+00:00",
+  "fetched_at": "2026-12-06T15:38:03.230791+00:00",
   "source": "graphql",
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 0,
-      "color": "#ebedf0"
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0,
-      "color": "#ebedf0"
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0,
-      "color": "#ebedf0"
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0,
-      "color": "#ebedf0"
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0,
-      "color": "#ebedf0"
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0,
-      "color": "#ebedf0"
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0,
-      "color": "#ebedf0"
-    },
     {
       "date": "2025-12-07",
       "count": 0,
@@ -1855,20 +1820,24 @@
     },
     {
       "date": "2026-12-05",
+      "count": 1,
+      "color": "#9be9a8"
+    },
+    {
+      "date": "2026-12-06",
       "count": 0,
       "color": "#ebedf0"
     }
   ],
-  "total": 94,
+  "total": 95,
   "best_day": {
     "date": "2026-10-07",
     "count": 10,
     "color": "#216e39"
   },
-  "current_streak": 3,
+  "current_streak": 4,
   "longest_streak": 30,
   "monthly_totals": {
-    "2025-11": 0,
     "2025-12": 0,
     "2026-01": 3,
     "2026-02": 0,
@@ -1881,6 +1850,6 @@
     "2026-09": 14,
     "2026-10": 49,
     "2026-11": 24,
-    "2026-12": 4
+    "2026-12": 5
   }
 }
